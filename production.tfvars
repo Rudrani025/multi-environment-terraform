@@ -1,0 +1,6 @@
+environment   = "production"
+instance_type = "t3.large"
+bucket_suffix = "production"
+vpc_cidr      = "10.30.0.0/16"
+subnet_cidr   = "10.30.1.0/24"
+ssh_cidr      = "123.201.215.31/32"

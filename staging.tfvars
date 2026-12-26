@@ -1,0 +1,6 @@
+environment   = "staging"
+instance_type = "t3.medium"
+bucket_suffix = "staging"
+vpc_cidr      = "10.20.0.0/16"
+subnet_cidr   = "10.20.1.0/24"
+ssh_cidr      = "123.201.215.31/32"

@@ -1,0 +1,6 @@
+environment   = "dev"
+instance_type = "t3.micro"
+bucket_suffix = "dev"
+vpc_cidr      = "10.10.0.0/16"
+subnet_cidr   = "10.10.1.0/24"
+ssh_cidr      = "123.201.215.31/32"
