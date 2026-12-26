@@ -170,8 +170,44 @@ terraform plan -var-file="production.tfvars"
 
 ## 📸 Project Screenshots
 
-Screenshots documenting the project structure, Terraform validation, workspace configuration, environment plans, and module configurations are available in the [`screenshots/`](screenshots/) directory.
+### 1. Project Structure
+![Project Structure](screenshots/01-project-structure.png)
 
+### 2. Terraform Workspaces
+![Terraform Workspaces](screenshots/02-terraform-workspaces.png)
+
+### 3. Terraform Validation
+![Terraform Validation](screenshots/03-terraform-validation.png)
+
+### 4. Dev Environment Plan
+![Dev Plan](screenshots/04-dev-environment-plan.png)
+
+### 5. Staging Environment Plan
+![Staging Plan](screenshots/05-staging-environment-plan.png)
+
+### 6. Production Environment Plan
+![Production Plan](screenshots/06-production-environment-plan.png)
+
+### 7. Security Group Configuration
+![Security Group](screenshots/07-security-group-configuration.png)
+
+### 8. S3 Remote Backend
+![S3 Backend](screenshots/08-s3-remote-backend.png)
+
+### 9. EC2 Module Configuration
+![EC2 Module](screenshots/09-ec2-module-configuration.png)
+
+### 10. VPC Module Configuration
+![VPC Module](screenshots/10-vpc-module-configuration.png)
+
+### 11. Dev Variables
+![Dev Variables](screenshots/11-dev-variables.png)
+
+### 12. Staging Variables
+![Staging Variables](screenshots/12-staging-variables.png)
+
+### 13. Production Variables
+![Production Variables](screenshots/13-production-variables.png)
 ## ✅ Project Status
 
 - [x] Terraform project structure created.
