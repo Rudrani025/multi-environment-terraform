@@ -232,7 +232,7 @@ Through this project, I explored:
 - Git and GitHub version control.
 
 ## 👩‍💻 Author
-
+**Rudrani Gawande**
 **Terraform Infrastructure Design Project**
 
 *Built as part of an Internship Project.*
